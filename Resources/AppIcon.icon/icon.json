@@ -1,0 +1,89 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "srgb:0.00500,0.09412,0.27451,1.00000",
+      "srgb:0.00784,0.03529,0.19608,1.00000"
+    ],
+    "orientation": {
+      "start": {
+        "x": 0.5,
+        "y": 0
+      },
+      "stop": {
+        "x": 0.5,
+        "y": 0.78
+      }
+    }
+  },
+  "groups": [
+    {
+      "name": "03 · Grid pulse",
+      "layers": [
+        {
+          "image-name": "05-Pulse.svg",
+          "name": "Pulse"
+        }
+      ],
+      "specular": false,
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.08
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    },
+    {
+      "name": "02 · Energy mix",
+      "layers": [
+        {
+          "image-name": "02-Mint.svg",
+          "name": "Mint"
+        },
+        {
+          "image-name": "03-Cyan.svg",
+          "name": "Cyan"
+        },
+        {
+          "image-name": "04-Ocean.svg",
+          "name": "Ocean"
+        }
+      ],
+      "lighting": "individual",
+      "specular": false,
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.1
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    },
+    {
+      "name": "01 · Midnight",
+      "layers": [
+        {
+          "image-name": "01-Sky.svg",
+          "name": "Top light",
+          "glass": false
+        }
+      ],
+      "specular": false,
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}

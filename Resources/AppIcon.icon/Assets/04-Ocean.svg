@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1254 1254">
+  <defs>
+    <linearGradient id="ocean" x1="1" y1="0" x2=".45" y2="1">
+      <stop stop-color="#00bfff"/>
+      <stop offset=".50" stop-color="#009aff"/>
+      <stop offset="1" stop-color="#0069ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#ocean)" d="M1038.5 410.5 C1072.5 478 1090 546 1090 620 C1090 879 888 1085 633.5 1090 L633.5 987.5 C831 983 990 821 990 620 C990 562 977 509 952 457 Z"/>
+</svg>

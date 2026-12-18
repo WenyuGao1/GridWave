@@ -15,41 +15,28 @@ Check demand, carbon intensity and wholesale prices as the day unfolds.</p>
   <a href="#installation">First launch and Apple security checks</a> · <a href="https://github.com/WenyuGao1/GridWave/releases/download/v1.0.0-preview.1/SHA256SUMS.txt">SHA-256</a>
 </p>
 
-## Read the grid in a minute
+## Follow several grids on your desktop
 
-**What changed since breakfast?** Select a region, then click **Demand** to see when electricity use peaked. Switch to **By fuel** to see which sources supplied power through the day. The time next to each reading tells you how recent it is.
+Give each widget its own region, metric and theme. You can see how France generates electricity, check demand in Germany and follow Brazil’s renewable share side by side. Each widget shows the time or year its data covers.
+
+<p align="center">
+  <a href="Docs/desktop-widgets.png"><img src="Docs/desktop-widgets.png" width="860" alt="Six GridWave desktop widgets showing electricity data for Great Britain, Germany, France, mainland China, the United States and Brazil"></a>
+</p>
+
+Right-click the desktop, choose **Edit Widgets** and search for **GridWave**. Right-click a widget and choose **Edit GridWave** to customise it. Click **↻** to refresh in the background or click the chart to open that grid.
+
+## Dashboard and menu bar
+
+**In the main window**, select **Demand** to find the day’s peak. Switch to **By fuel** to see which sources supplied power at that time.
+
+**In the menu bar**, keep one reading beside the clock. Click it to see the trend, check the generation mix or switch between pinned grids.
+
+<p align="center">
+  <a href="Docs/main-window.png"><img src="Docs/main-window.png" width="58%" alt="GridWave dashboard with Great Britain’s generation mix, carbon intensity and 24-hour demand curve"></a>
+  <a href="Docs/menu-bar.png"><img src="Docs/menu-bar.png" width="40.5%" alt="Mac menu bar showing 29.9 GW of demand in Great Britain, with a popover for trends and pinned grids"></a>
+</p>
 
 **When is electricity cleaner?** Look at carbon intensity, measured in grams of CO₂ per kilowatt-hour. In Great Britain, the forecast can help you choose a lower-carbon time for a flexible task such as charging a car. Your own electricity tariff determines what you pay.
-
-<p align="center"><a href="Docs/overview.png"><img src="Docs/overview.png" width="830" alt="Great Britain dashboard with demand, generation by fuel, carbon intensity, net imports and a 24-hour demand curve"></a></p>
-
-## On your desktop and in the menu bar
-
-<table>
-<tr>
-<td width="55%" valign="top">
-
-### Desktop widgets
-
-Right-click the desktop, choose **Edit Widgets**, then search for **GridWave**. Right-click a widget and choose **Edit GridWave** to select its region, metric and theme.
-
-Set up a row of grids or watch several metrics for one region. Each widget has its own theme and refresh button. Click **↻** to refresh in the background or click the chart to open the grid.
-
-<img src="Verification/medium-DE.png" width="100%" alt="Germany generation by fuel, light theme">
-<img src="Verification/Themes/mix-deepOcean-304x134.png" width="100%" alt="France generation by fuel, deep ocean blue theme">
-
-</td>
-<td width="45%" valign="top">
-
-### Menu bar
-
-Keep one reading beside your clock. Click it to see the trend and switch between pinned grids.
-
-<img src="Docs/menu.png" width="100%" alt="GridWave menu with quick switches for Britain, Germany and France">
-
-</td>
-</tr>
-</table>
 
 ## Compare places without losing context
 
